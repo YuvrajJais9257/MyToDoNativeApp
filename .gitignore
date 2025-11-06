@@ -1,0 +1,77 @@
+# Kiro IDE files
+.kiro/
+
+# Environment variables (all .env files)
+**/.env
+**/.env.*
+!**/.env.example
+
+# Backend
+todo-backend/node_modules/
+todo-backend/dist/
+todo-backend/coverage/
+todo-backend/.nyc_output/
+
+# React Native
+TodoApp/node_modules/
+TodoApp/.metro-health-check*
+TodoApp/.expo/
+TodoApp/dist/
+TodoApp/web-build/
+
+# Android
+TodoApp/android/app/build/
+TodoApp/android/build/
+TodoApp/android/.gradle/
+TodoApp/android/local.properties
+TodoApp/android/app/release/
+TodoApp/android/app/debug/
+TodoApp/android/.idea/
+TodoApp/android/*.iml
+
+# iOS (if you add iOS later)
+TodoApp/ios/build/
+TodoApp/ios/Pods/
+TodoApp/ios/*.xcworkspace/xcuserdata/
+TodoApp/ios/*.xcodeproj/xcuserdata/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# Dependency directories
+node_modules/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
