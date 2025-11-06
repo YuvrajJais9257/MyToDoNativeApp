@@ -2,6 +2,8 @@
 
 A full-stack mobile task management application built with **React Native CLI** and **NestJS** backend, featuring secure JWT authentication and comprehensive task management capabilities.
 
+> 📸 **[View all screenshots](Screenshots/)** to see the complete user experience from authentication to task management!
+
 ## 🎯 Features
 
 ### 🔐 Authentication
@@ -72,7 +74,7 @@ A full-stack mobile task management application built with **React Native CLI** 
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/react-native-todo-app.git
+git clone https://github.com/YuvrajJais9257/MyToDoNativeApp.git
 cd react-native-todo-app
 ```
 
@@ -107,17 +109,23 @@ npx react-native run-android
 
 ## 📱 Demo Flow
 
-### Authentication
-1. **Register**: Create account with email/password
-2. **Login**: Secure authentication with JWT tokens
-3. **Auto-refresh**: Seamless token management
+### 🔐 Authentication ([Screenshots](Screenshots/))
+1. **Register** ([signup.png](Screenshots/signup.png)): Create account with email/password validation
+2. **Login** ([login.png](Screenshots/login.png)): Secure authentication with JWT tokens
+3. **Logout** ([logout.png](Screenshots/logout.png)): Secure session termination with confirmation
 
-### Task Management
-1. **Create Task**: Add title, description, priority, deadline
-2. **View Tasks**: List with priority indicators and status
-3. **Edit Task**: Update any task properties
-4. **Complete Task**: Toggle completion status
-5. **Delete Task**: Remove tasks with confirmation
+### ✅ Task Management ([Screenshots](Screenshots/))
+1. **View Tasks** ([homepage.png](Screenshots/homepage.png), [tasks.png](Screenshots/tasks.png)): Clean list with priority indicators
+2. **Create Task** ([addNewTask.png](Screenshots/addNewTask.png)): Add title, description, priority, deadline
+3. **Set Deadlines** ([setDeadline.png](Screenshots/setDeadline.png)): Interactive date picker
+4. **Task Details** ([specifyTaskDetailsGrammarly.png](Screenshots/specifyTaskDetailsGrammarly.png)): Rich task information
+5. **Complete Tasks** ([Completed tasks.png](Screenshots/Completed%20tasks.png)): Toggle completion status
+6. **Delete Tasks** ([deleteTasks.png](Screenshots/deleteTasks.png)): Safe deletion with confirmation
+
+### 🎨 UI/UX Features
+- **Responsive Design**: Works in portrait and landscape ([homepage(landscape).png](Screenshots/homepage(landscape).png))
+- **Form Validation** ([createTaskError.png](Screenshots/createTaskError.png)): Real-time input validation
+- **Modern UI** ([tryOurStylus.png](Screenshots/tryOurStylus.png)): Clean, intuitive interface
 
 ## 🔧 Environment Variables
 
@@ -172,7 +180,38 @@ npm test
 
 ## 📱 Screenshots
 
-*Add screenshots of your app here*
+### 🔐 Authentication Flow
+<div align="center">
+  <img src="Screenshots/login.png" width="250" alt="Login Screen"/>
+  <img src="Screenshots/signup.png" width="250" alt="Registration Screen"/>
+  <img src="Screenshots/logout.png" width="250" alt="Logout Confirmation"/>
+</div>
+
+### 📋 Task Management
+<div align="center">
+  <img src="Screenshots/homepage.png" width="250" alt="Task List - Portrait"/>
+  <img src="Screenshots/tasks.png" width="250" alt="Task List with Items"/>
+  <img src="Screenshots/Completed tasks.png" width="250" alt="Completed Tasks"/>
+</div>
+
+### ➕ Task Creation & Editing
+<div align="center">
+  <img src="Screenshots/addNewTask.png" width="250" alt="Add New Task"/>
+  <img src="Screenshots/setDeadline.png" width="250" alt="Set Task Deadline"/>
+  <img src="Screenshots/specifyTaskDetailsGrammarly.png" width="250" alt="Task Details"/>
+</div>
+
+### 🎯 Advanced Features
+<div align="center">
+  <img src="Screenshots/deleteTasks.png" width="250" alt="Delete Task Confirmation"/>
+  <img src="Screenshots/createTaskError.png" width="250" alt="Form Validation"/>
+  <img src="Screenshots/homepage(landscape).png" width="400" alt="Landscape Mode"/>
+</div>
+
+### 🎨 UI Highlights
+<div align="center">
+  <img src="Screenshots/tryOurStylus.png" width="250" alt="Modern UI Design"/>
+</div>
 
 ## 🤝 Contributing
 
@@ -189,7 +228,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 👨‍💻 Author
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
+- GitHub: [@yourusername](https://github.com/YuvrajJais9257)
 - LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
 
 ## 🙏 Acknowledgments
